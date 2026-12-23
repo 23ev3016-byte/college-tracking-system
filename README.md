@@ -1,4 +1,7 @@
 # Campus Tracker 🗺️📍
+
+> **Older version.** This is the first prototype, kept for history. It has no login, so do not run it on a public address. The current project, with login, visitor pass, Android app and 3D tour, is in **[campus-digital-twin](https://github.com/23ev3016-byte/campus-digital-twin)**.
+
 **A live campus map that tracks objects by GPS in real time, lets you upload photos from your phone, and identifies what's in them with AI.**
 
 <!-- DEMO GIF: record 10–15s of the map with moving markers and a photo being identified, save as docs/demo.gif, then uncomment the line below -->
